@@ -1,0 +1,6 @@
+{
+  "name": "Suspect Lineup: Witness Detective",
+  "description": "Interactive A2.2 ESL physical appearance detective game with 10 progressive suspect lineup levels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
